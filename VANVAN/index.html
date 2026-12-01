@@ -1,0 +1,2165 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="format-detection" content="telephone=no">
+    <title>Holy Baptism & 1st Christening — Shaevan Iverson Manansala</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Canvas Confetti for celebratory sparkles -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <!-- Google Fonts: Luxury Serif, Calligraphy Script, and Clean UI Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@400;500;600;700;800&family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                screens: {
+                    'xs': '375px',
+                    'sm': '640px',
+                    'md': '768px',
+                    'lg': '1024px',
+                    'xl': '1280px',
+                },
+                extend: {
+                    colors: {
+                        iceBlue: '#F2F8FD',
+                        mistBlue: '#E2EEF8',
+                        powderBlue: '#CBE1F7',
+                        royalSky: '#4A88C7',
+                        deepNavy: '#122646',
+                        goldAccent: '#D4AF37',
+                        goldLight: '#FBF3D5',
+                        goldDark: '#997A1E',
+                        softCream: '#FAF8F5',
+                        pearlWhite: '#FFFFFF',
+                    },
+                    fontFamily: {
+                        cinzel: ['Cinzel', 'serif'],
+                        cinzelDeco: ['Cinzel Decorative', 'serif'],
+                        serif: ['Cormorant Garamond', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        script: ['Great Vibes', 'cursive'],
+                        brush: ['Alex Brush', 'cursive'],
+                    },
+                    boxShadow: {
+                        'luxury': '0 20px 50px -10px rgba(18, 38, 70, 0.08), 0 0 0 1px rgba(212, 175, 55, 0.22)',
+                        'luxury-lg': '0 30px 70px -15px rgba(18, 38, 70, 0.15), 0 0 0 1px rgba(212, 175, 55, 0.35)',
+                        'gold-glow': '0 0 35px rgba(212, 175, 55, 0.3)',
+                        'inner-gold': 'inset 0 0 15px rgba(212, 175, 55, 0.15)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root {
+            --gold-primary: #D4AF37;
+            --gold-gradient: linear-gradient(135deg, #ECC875 0%, #FFF5D0 30%, #D4AF37 60%, #9E7D23 100%);
+            --gold-foil: linear-gradient(110deg, #b38728 0%, #fbf5b7 25%, #daae42 50%, #fbf5b7 75%, #aa771c 100%);
+            --card-glass: rgba(255, 255, 255, 0.82);
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #F4F8FC;
+            color: #2D3748;
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(203, 225, 247, 0.35) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, rgba(251, 243, 213, 0.4) 0px, transparent 50%),
+                radial-gradient(at 50% 100%, rgba(226, 238, 248, 0.4) 0px, transparent 50%);
+            background-attachment: fixed;
+        }
+
+        /* Gold Shimmer Typography */
+        .text-gold-gradient {
+            background: var(--gold-foil);
+            background-size: 200% auto;
+            color: transparent;
+            -webkit-background-clip: text;
+            background-clip: text;
+            animation: foilShimmer 5s linear infinite;
+        }
+
+        @keyframes foilShimmer {
+            0% { background-position: 0% center; }
+            100% { background-position: 200% center; }
+        }
+
+        /* Glassmorphism Card Styling */
+        .glass-stationery {
+            background: var(--card-glass);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            box-shadow: 0 20px 45px -10px rgba(18, 38, 70, 0.07), 0 0 0 1px rgba(212, 175, 55, 0.22);
+            position: relative;
+        }
+
+        .glass-stationery-gold {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.35);
+            box-shadow: 0 25px 55px -12px rgba(212, 175, 55, 0.15), 0 0 0 1px rgba(255, 255, 255, 0.8) inset;
+        }
+
+        /* Ornate Filigree Corner Accents */
+        .ornate-corners {
+            position: relative;
+        }
+        .ornate-corners::before,
+        .ornate-corners::after {
+            content: '';
+            position: absolute;
+            width: 22px;
+            height: 22px;
+            pointer-events: none;
+            border-color: rgba(212, 175, 55, 0.6);
+            border-style: solid;
+        }
+        .ornate-corners::before {
+            top: 10px;
+            left: 10px;
+            border-width: 2px 0 0 2px;
+        }
+        .ornate-corners::after {
+            bottom: 10px;
+            right: 10px;
+            border-width: 0 2px 2px 0;
+        }
+
+        /* 3D Realistic Envelope Animation */
+        .envelope-perspective {
+            perspective: 1400px;
+        }
+
+        .envelope-box {
+            position: relative;
+            transform-style: preserve-3d;
+            transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* Envelope Flap Triangle */
+        .envelope-top-flap {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 180px;
+            transform-origin: top center;
+            transform-style: preserve-3d;
+            transition: transform 0.9s cubic-bezier(0.4, 0, 0.2, 1) 0.3s, z-index 0.2s 0.6s;
+            z-index: 40;
+            clip-path: polygon(0 0, 100% 0, 50% 100%);
+            background: linear-gradient(180deg, #DCEAFC 0%, #C6DDF8 100%);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+            border-bottom: 2px solid rgba(212, 175, 55, 0.4);
+        }
+
+        .envelope-top-flap::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            clip-path: polygon(0 0, 100% 0, 50% 100%);
+            border-top: 3px solid rgba(255, 255, 255, 0.9);
+            pointer-events: none;
+        }
+
+        .envelope-box.is-open .envelope-top-flap {
+            transform: rotateX(180deg);
+            z-index: 5;
+        }
+
+        /* Invitation card sliding out */
+        .invitation-inner-sheet {
+            transform: translateY(0);
+            transition: transform 1.2s cubic-bezier(0.25, 1, 0.5, 1) 0.9s, box-shadow 0.8s ease 1s;
+        }
+
+        .envelope-box.is-open .invitation-inner-sheet {
+            transform: translateY(-110%);
+            box-shadow: 0 35px 70px -15px rgba(18, 38, 70, 0.35);
+        }
+
+        /* Wax Seal Realistic Design */
+        .wax-seal {
+            background: radial-gradient(circle at 35% 35%, #F5E089 0%, #D4AF37 35%, #9E7D23 75%, #6B5111 100%);
+            box-shadow: 
+                0 10px 25px rgba(158, 125, 35, 0.4),
+                inset 0 2px 4px rgba(255, 255, 255, 0.6),
+                inset 0 -3px 6px rgba(0, 0, 0, 0.3),
+                0 0 0 4px rgba(212, 175, 55, 0.25);
+            transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .wax-seal:hover {
+            transform: scale(1.04);
+            box-shadow: 
+                0 15px 35px rgba(158, 125, 35, 0.55),
+                inset 0 2px 4px rgba(255, 255, 255, 0.8),
+                inset 0 -3px 6px rgba(0, 0, 0, 0.3),
+                0 0 0 6px rgba(212, 175, 55, 0.4);
+        }
+
+        /* Cathedral Portrait Arch */
+        .cathedral-arch {
+            border-top-left-radius: 9999px;
+            border-top-right-radius: 9999px;
+            border: 8px solid #FFFFFF;
+            box-shadow: 
+                0 0 0 2px rgba(212, 175, 55, 0.5),
+                0 25px 60px -10px rgba(18, 38, 70, 0.2),
+                inset 0 0 20px rgba(212, 175, 55, 0.15);
+            position: relative;
+        }
+
+        .halo-ring {
+            position: absolute;
+            inset: -14px;
+            border-top-left-radius: 9999px;
+            border-top-right-radius: 9999px;
+            border: 2px dashed rgba(212, 175, 55, 0.4);
+            pointer-events: none;
+        }
+
+        /* Mobile Form Input Zoom Prevention */
+        @media (max-width: 768px) {
+            input, select, textarea {
+                font-size: 16px !important;
+            }
+        }
+
+        /* Music Visualizer Bar Animation */
+        @keyframes soundWave {
+            0%, 100% { height: 3px; }
+            50% { height: 11px; }
+        }
+        .music-bar {
+            width: 2.5px;
+            background-color: #D4AF37;
+            border-radius: 9999px;
+            display: inline-block;
+            animation: soundWave 1.2s ease-in-out infinite;
+        }
+        .music-bar:nth-child(2) { animation-delay: 0.2s; }
+        .music-bar:nth-child(3) { animation-delay: 0.4s; }
+        .music-bar:nth-child(4) { animation-delay: 0.1s; }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F0F7FD;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C4DCF7;
+            border-radius: 9999px;
+            border: 2px solid #F0F7FD;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D4AF37;
+        }
+
+        /* Ribbon Banner */
+        .ribbon-banner {
+            background: linear-gradient(90deg, #122646 0%, #1A365D 50%, #122646 100%);
+            box-shadow: 0 6px 20px rgba(18, 38, 70, 0.25);
+        }
+    </style>
+</head>
+<body class="min-h-screen text-slate-700 relative selection:bg-powderBlue selection:text-deepNavy">
+
+    <!-- HEAVENLY BACKGROUND PARTICLES (STATIC & SERENE) -->
+    <div class="fixed inset-0 pointer-events-none overflow-hidden z-0" id="ambient-particles" aria-hidden="true">
+        <div class="absolute top-16 left-[8%] text-powderBlue/40 text-4xl"><i class="fa-solid fa-dove"></i></div>
+        <div class="absolute top-1/4 right-[7%] text-goldAccent/25 text-3xl"><i class="fa-solid fa-dove"></i></div>
+        <div class="absolute bottom-1/3 left-[6%] text-powderBlue/35 text-5xl"><i class="fa-solid fa-dove"></i></div>
+        
+        <!-- Soft Cross & Star Accents -->
+        <div class="absolute top-28 right-[18%] text-goldAccent/25 text-xl"><i class="fa-solid fa-cross"></i></div>
+        <div class="absolute top-1/2 left-[12%] text-goldAccent/25 text-2xl"><i class="fa-solid fa-sparkles"></i></div>
+        <div class="absolute bottom-1/4 right-[10%] text-goldAccent/30 text-lg"><i class="fa-solid fa-star"></i></div>
+        <div class="absolute top-3/4 left-[22%] text-powderBlue/30 text-xl"><i class="fa-solid fa-cloud"></i></div>
+    </div>
+
+    <!-- TOP AUDIO & CONTROLS CAPSULE -->
+    <header class="fixed top-3 left-0 right-0 z-40 px-2 sm:px-3 max-w-5xl mx-auto">
+        <div class="glass-stationery py-2 px-3 sm:py-2.5 sm:px-6 rounded-full flex items-center justify-between shadow-luxury border border-white/90 overflow-hidden">
+            <!-- Left Branding -->
+            <div class="flex items-center gap-2 sm:gap-3 min-w-0">
+                <span class="w-7 h-7 sm:w-8 sm:h-8 rounded-full bg-gradient-to-br from-goldAccent to-amber-600 text-white flex items-center justify-center text-[10px] sm:text-xs shadow-md shrink-0">
+                    <i class="fa-solid fa-cross"></i>
+                </span>
+                <div class="min-w-0">
+                    <h1 class="font-cinzel text-[10px] xs:text-[11px] sm:text-sm font-bold tracking-wider sm:tracking-widest text-deepNavy uppercase truncate max-w-[120px] xs:max-w-[180px] sm:max-w-none">Shaevan Iverson Manansala</h1>
+                    <p class="text-[10px] text-slate-500 font-serif italic hidden sm:block">A Sacred Sacrament of Love & Faith</p>
+                </div>
+            </div>
+
+            <!-- Right Controls: Music Indicator, Confetti, and Envelope -->
+            <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                <!-- Replay Envelope -->
+                <button onclick="reopenEnvelope()" class="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[11px] font-semibold text-slate-700 bg-white/80 hover:bg-white border border-powderBlue/80 hover:border-goldAccent shadow-sm transition" title="Replay Opening Ceremony">
+                    <i class="fa-solid fa-envelope-open-text text-goldAccent"></i>
+                    <span>Envelope</span>
+                </button>
+
+                <!-- Flower/Star Shower -->
+                <button onclick="triggerBlessingConfetti()" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full text-[11px] font-semibold text-deepNavy bg-gradient-to-r from-goldLight to-amber-100 hover:from-amber-200 hover:to-goldLight border border-goldAccent/40 shadow-sm transition active:scale-95 shrink-0" title="Shower Golden Blessings">
+                    <i class="fa-solid fa-wand-magic-sparkles text-goldAccent"></i>
+                    <span class="hidden sm:inline">Blessings</span>
+                </button>
+
+                <!-- Music Indicator & Audio Toggle (Contained Inside Header Border) -->
+                <button id="audio-toggle-btn" onclick="toggleAudio()" class="inline-flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3.5 py-1.5 rounded-full bg-deepNavy text-white hover:bg-slate-900 text-[11px] font-semibold shadow-md transition active:scale-95 border border-goldAccent/40 shrink-0" title="Toggle Lullaby Music">
+                    <span id="music-bars" class="hidden items-center gap-0.5 h-3">
+                        <span class="music-bar"></span>
+                        <span class="music-bar"></span>
+                        <span class="music-bar"></span>
+                    </span>
+                    <i id="music-icon" class="fa-solid fa-music text-goldAccent text-xs"></i>
+                    <span id="music-label" class="hidden xs:inline">Lullaby</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========================================== -->
+    <!-- 1. LUXURY 3D ENVELOPE OPENING OVERLAY      -->
+    <!-- ========================================== -->
+    <div id="envelope-overlay" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-md transition-all duration-1000">
+        <div class="envelope-perspective w-full max-w-lg mx-auto">
+            <div id="envelope-box" class="envelope-box relative bg-white rounded-3xl shadow-2xl border border-white/80 p-6 sm:p-8 text-center overflow-visible">
+                
+                <!-- Envelope Triangular Flap -->
+                <div class="envelope-top-flap flex items-end justify-center pb-3">
+                    <!-- Flap Inner Gold Ribbon -->
+                    <div class="absolute top-1/2 left-0 right-0 h-4 bg-gradient-to-r from-transparent via-goldAccent/50 to-transparent"></div>
+                    
+                    <!-- 3D Wax Seal Button -->
+                    <button onclick="openEnvelope()" class="wax-seal relative z-50 w-20 h-20 sm:w-24 sm:h-24 rounded-full flex flex-col items-center justify-center text-white focus:outline-none cursor-pointer transform -mb-10 sm:-mb-12 group" title="Break seal to open invitation">
+                        <div class="w-full h-full rounded-full border-2 border-amber-950/20 flex flex-col items-center justify-center p-2">
+                            <i class="fa-solid fa-cross text-2xl sm:text-3xl text-amber-950 drop-shadow-sm group-hover:scale-110 transition-transform"></i>
+                            <span class="font-cinzel text-[8px] sm:text-[9px] uppercase tracking-widest font-extrabold text-amber-950 mt-1">OPEN SEAL</span>
+                        </div>
+                    </button>
+                </div>
+
+                <!-- Inside Preview Card -->
+                <div class="invitation-inner-sheet pt-28 pb-4 px-2 sm:px-6 flex flex-col items-center">
+                    <div class="w-12 h-1 bg-goldAccent/60 rounded-full mb-4"></div>
+                    
+                    <span class="font-script text-3xl sm:text-4xl text-goldAccent mb-1">Cordially Invited to the</span>
+                    <h2 class="font-cinzel text-xl sm:text-2xl font-bold tracking-widest text-deepNavy uppercase">
+                        Holy Baptism & Christening
+                    </h2>
+                    <p class="font-serif italic text-lg sm:text-xl text-slate-600 mt-1">of our beloved child</p>
+                    
+                    <!-- Baby Shaevan Name Badge -->
+                    <div class="my-4 py-2 px-6 rounded-2xl bg-gradient-to-r from-powderBlue/40 via-white to-powderBlue/40 border border-powderBlue">
+                        <span class="font-cinzel text-xl sm:text-2xl font-bold text-deepNavy tracking-wider">
+                            SHAEVAN IVERSON MANANSALA
+                        </span>
+                    </div>
+
+                    <!-- Date & Place Stamp -->
+                    <div class="w-full max-w-xs border-y border-goldAccent/30 py-3 flex justify-around text-xs font-semibold text-slate-700 tracking-wider">
+                        <span class="flex items-center gap-1.5"><i class="fa-regular fa-calendar-check text-goldAccent"></i> DEC 14, 2026</span>
+                        <span class="text-goldAccent/50">•</span>
+                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-goldAccent"></i> URDANETA, PH</span>
+                    </div>
+
+                    <!-- Seal Instruction -->
+                    <p class="text-xs text-slate-500 italic mt-6 flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-arrow-up text-goldAccent"></i>
+                        Tap the golden wax seal above to reveal the ceremony details
+                    </p>
+
+                    <!-- Instant Skip -->
+                    <button onclick="skipEnvelope()" class="mt-4 text-[11px] font-semibold text-slate-400 hover:text-deepNavy underline transition">
+                        Directly enter invitation &rarr;
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- MAIN INVITATION CONTENT                    -->
+    <!-- ========================================== -->
+    <main class="relative z-10 pt-24 sm:pt-28 pb-28 px-4 max-w-5xl mx-auto space-y-24 sm:space-y-28">
+
+        <!-- ========================================== -->
+        <!-- 2. HERO SECTION                            -->
+        <!-- ========================================== -->
+        <section id="home" class="text-center relative pt-4 max-w-4xl mx-auto">
+            
+            <!-- Ornate Sacred Cross Emblem -->
+            <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-white shadow-luxury text-goldAccent border-2 border-goldLight mb-6 relative group hover:scale-105 transition-transform duration-300">
+                <i class="fa-solid fa-cross text-2xl"></i>
+                <div class="absolute inset-0 rounded-full border border-goldAccent/30"></div>
+            </div>
+
+            <!-- Pre-title Calligraphy -->
+            <span class="block font-script text-4xl sm:text-5xl md:text-6xl text-goldAccent mb-2">
+                Welcome to the Holy Baptism of
+            </span>
+
+            <!-- Grand Name -->
+            <h1 class="font-cinzel text-3xl sm:text-5xl md:text-6xl font-extrabold text-deepNavy tracking-wider uppercase mb-3 leading-tight">
+                Shaevan Iverson <span class="text-royalSky font-normal font-cinzelDeco">Manansala</span>
+            </h1>
+
+            <p class="text-slate-500 max-w-lg mx-auto text-xs sm:text-sm font-semibold tracking-widest uppercase mb-10 flex items-center justify-center gap-2">
+                <span class="w-8 h-px bg-goldAccent/60"></span>
+                Child of God • Gift of Heaven • Blessed Forever
+                <span class="w-8 h-px bg-goldAccent/60"></span>
+            </p>
+
+            <!-- Cathedral Arch Portrait Frame -->
+            <div class="relative w-64 h-84 sm:w-72 sm:h-96 mx-auto mb-14">
+                <div class="cathedral-arch w-full h-full overflow-hidden bg-white">
+                    <!-- Baby Photo with Graceful Fallback to 1pic.jpg / Unsplash -->
+                    <img id="baby-hero-img" 
+                         src="1.2.png" 
+                         alt="Baby Shaevan Iverson" 
+                         class="w-full h-full object-cover object-center transform hover:scale-105 transition-transform duration-700"
+                         onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=800&q=80';">
+                    
+                    <!-- Soft Heavenly Gradient Overlay -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-deepNavy/70 via-transparent to-transparent"></div>
+                    
+                    <!-- Arch Caption -->
+                    <div class="absolute bottom-4 left-0 right-0 text-center text-white px-4">
+                        <span class="font-script text-3xl text-goldLight block leading-none">Shaevan Iverson</span>
+                        <span class="text-[10px] tracking-widest uppercase font-semibold text-white/90">First Christening • 2026</span>
+                    </div>
+                </div>
+
+                <!-- Decorative Halo Rings -->
+                <div class="halo-ring"></div>
+                <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-goldAccent text-white flex items-center justify-center text-xs shadow-md border-2 border-white">
+                    <i class="fa-solid fa-crown text-[10px]"></i>
+                </div>
+            </div>
+
+            <!-- Live Countdown To The Sacred Day -->
+            <div class="max-w-2xl mx-auto px-2">
+                <div id="cd-status-badge" class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-powderBlue/40 border border-powderBlue text-deepNavy text-xs font-bold uppercase tracking-widest mb-6">
+                    <i class="fa-regular fa-clock text-goldAccent"></i>
+                    <span>Counting Down To Monday, Dec 14, 2026</span>
+                </div>
+
+                <div id="countdown" class="grid grid-cols-4 gap-2 xs:gap-3 sm:gap-5 w-full">
+                    <div class="glass-stationery-gold p-3 xs:p-4 sm:p-5 rounded-2xl text-center">
+                        <span id="cd-days" class="block font-cinzel text-xl xs:text-2xl sm:text-4xl font-extrabold text-deepNavy">00</span>
+                        <span class="text-[9px] xs:text-[10px] sm:text-xs text-slate-500 uppercase tracking-widest font-bold">Days</span>
+                    </div>
+                    <div class="glass-stationery-gold p-3 xs:p-4 sm:p-5 rounded-2xl text-center">
+                        <span id="cd-hours" class="block font-cinzel text-xl xs:text-2xl sm:text-4xl font-extrabold text-deepNavy">00</span>
+                        <span class="text-[9px] xs:text-[10px] sm:text-xs text-slate-500 uppercase tracking-widest font-bold">Hours</span>
+                    </div>
+                    <div class="glass-stationery-gold p-3 xs:p-4 sm:p-5 rounded-2xl text-center">
+                        <span id="cd-minutes" class="block font-cinzel text-xl xs:text-2xl sm:text-4xl font-extrabold text-deepNavy">00</span>
+                        <span class="text-[9px] xs:text-[10px] sm:text-xs text-slate-500 uppercase tracking-widest font-bold">Mins</span>
+                    </div>
+                    <div class="glass-stationery-gold p-3 xs:p-4 sm:p-5 rounded-2xl text-center">
+                        <span id="cd-seconds" class="block font-cinzel text-xl xs:text-2xl sm:text-4xl font-extrabold text-royalSky">00</span>
+                        <span class="text-[9px] xs:text-[10px] sm:text-xs text-slate-500 uppercase tracking-widest font-bold">Secs</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 3. SACRED BLESSING & BIBLE VERSES TABS     -->
+        <!-- ========================================== -->
+        <section class="max-w-3xl mx-auto">
+            <div class="glass-stationery p-8 sm:p-12 rounded-3xl text-center relative overflow-hidden ornate-corners">
+                <div class="w-10 h-10 rounded-full bg-goldLight text-goldAccent flex items-center justify-center mx-auto mb-4 text-lg">
+                    <i class="fa-solid fa-book-bible"></i>
+                </div>
+
+                <!-- Verse Display Area -->
+                <div id="verse-content" class="transition-opacity duration-500">
+                    <p id="verse-text" class="font-serif text-xl sm:text-2xl text-slate-700 italic leading-relaxed mb-4">
+                        "For this child I prayed, and the Lord has granted me my petition that I made to him. Therefore I have given him to the Lord. As long as he lives, he is given to the Lord."
+                    </p>
+                    <span id="verse-ref" class="font-cinzel text-xs font-bold text-goldAccent uppercase tracking-widest">
+                        — 1 Samuel 1:27-28
+                    </span>
+                </div>
+
+                <!-- Interactive Scripture Switcher Tabs -->
+                <div class="flex items-center justify-center gap-2 mt-8 pt-6 border-t border-slate-200/70">
+                    <button onclick="switchVerse(0)" class="verse-btn active px-3 py-1 rounded-full text-[11px] font-semibold bg-deepNavy text-white transition">1 Samuel</button>
+                    <button onclick="switchVerse(1)" class="verse-btn px-3 py-1 rounded-full text-[11px] font-semibold bg-white text-slate-600 hover:bg-slate-100 transition">Numbers</button>
+                    <button onclick="switchVerse(2)" class="verse-btn px-3 py-1 rounded-full text-[11px] font-semibold bg-white text-slate-600 hover:bg-slate-100 transition">Matthew</button>
+                    <button onclick="switchVerse(3)" class="verse-btn px-3 py-1 rounded-full text-[11px] font-semibold bg-white text-slate-600 hover:bg-slate-100 transition">Psalm 127</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 4. EVENT DETAILS: CEREMONY & RECEPTION     -->
+        <!-- ========================================== -->
+        <section id="details" class="space-y-12">
+            <div class="text-center">
+                <span class="font-script text-3xl sm:text-4xl text-goldAccent block">Sacred Venues & Schedule</span>
+                <h2 class="font-cinzel text-2xl sm:text-4xl font-bold text-deepNavy uppercase tracking-wider">Event Details</h2>
+                <div class="w-16 h-0.5 bg-goldAccent mx-auto mt-2"></div>
+            </div>
+
+            <!-- Two Dual Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Card 1: Holy Sacrament of Baptism -->
+                <div class="glass-stationery rounded-3xl p-7 sm:p-9 relative hover:shadow-luxury-lg transition-all duration-300 border-t-4 border-t-royalSky flex flex-col justify-between">
+                    <div>
+                        <!-- Header Badge -->
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-100 text-royalSky font-bold text-xs uppercase tracking-widest">
+                                <i class="fa-solid fa-church"></i> Ceremony
+                            </span>
+                            <span class="text-xs font-semibold text-slate-400">Solemn Sacrament</span>
+                        </div>
+
+                        <h3 class="font-cinzel text-2xl font-bold text-deepNavy mb-2">Baptism Rites</h3>
+                        <p class="text-xs text-slate-500 mb-6 font-serif italic">
+                            Blessing, holy water pouring, and the candle lighting sacrament.
+                        </p>
+
+                        <!-- Details List -->
+                        <ul class="space-y-4 text-sm text-slate-700 mb-8">
+                            <li class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-full bg-powderBlue/40 text-royalSky flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-regular fa-calendar-check"></i>
+                                </div>
+                                <div>
+                                    <strong class="block text-deepNavy font-semibold">Monday, December 14, 2026</strong>
+                                    <span class="text-xs text-slate-500">10:00 AM Promptly (Godparents assemble 10:00 AM)</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-full bg-powderBlue/40 text-royalSky flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <strong class="block text-deepNavy font-semibold">Cathedral of Our Lady of the Immaculate Conception</strong>
+                                    <span class="text-xs text-slate-500 block">Aruego Street, Urdaneta City, Pangasinan</span>
+                                    <button onclick="copyToClipboard('Cathedral of Our Lady of the Immaculate Conception')" class="text-[11px] text-royalSky hover:underline font-semibold mt-1">
+                                        <i class="fa-regular fa-copy"></i> Copy Church Address
+                                    </button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="grid grid-cols-2 gap-3 pt-4 border-t border-slate-100">
+                        <a href="https://maps.app.goo.gl/pQjnG7hKWGgNVBb9A" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-royalSky hover:bg-blue-700 text-white text-xs font-semibold shadow-md transition">
+                            <i class="fa-solid fa-map-location-dot"></i> Google Maps
+                        </a>
+                        <button onclick="addToCalendar('Ceremony')" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white hover:bg-slate-50 text-slate-700 text-xs font-semibold shadow-sm border border-slate-200 transition">
+                            <i class="fa-regular fa-calendar-plus text-goldAccent"></i> Add Calendar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Card 2: Grand Reception -->
+                <div class="glass-stationery rounded-3xl p-7 sm:p-9 relative hover:shadow-luxury-lg transition-all duration-300 border-t-4 border-t-goldAccent flex flex-col justify-between">
+                    <div>
+                        <!-- Header Badge -->
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-800 font-bold text-xs uppercase tracking-widest">
+                                <i class="fa-solid fa-utensils"></i> Reception
+                            </span>
+                            <span class="text-xs font-semibold text-slate-400">Celebration & Luncheon</span>
+                        </div>
+
+                        <h3 class="font-cinzel text-2xl font-bold text-deepNavy mb-2">Grand Luncheon</h3>
+                        <p class="text-xs text-slate-500 mb-6 font-serif italic">
+                            Four-course feast, godparents' toast, cake cutting, and joyous games.
+                        </p>
+
+                        <!-- Details List -->
+                        <ul class="space-y-4 text-sm text-slate-700 mb-8">
+                            <li class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-full bg-amber-50 text-goldAccent flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-regular fa-clock"></i>
+                                </div>
+                                <div>
+                                    <strong class="block text-deepNavy font-semibold">Monday, December 14, 2026</strong>
+                                    <span class="text-xs text-slate-500">12:30 PM Onwards (Cocktails at 12:00 PM)</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="w-8 h-8 rounded-full bg-amber-50 text-goldAccent flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-hotel"></i>
+                                </div>
+                                <div>
+                                    <strong class="block text-deepNavy font-semibold">Estrada Street, Poblacion Urdaneta CIty (torres compound)</strong>
+                                    <span class="text-xs text-slate-500 block">Estrada Street, Urdaneta City, Pangasinan</span>
+                                    <button onclick="copyToClipboard('Estrada Street, Poblacion Urdaneta CIty (TORRES COMPOUND), Estrada Street, Urdaneta City, Pangasinan')" class="text-[11px] text-amber-700 hover:underline font-semibold mt-1">
+                                        <i class="fa-regular fa-copy"></i> Copy Reception Address
+                                    </button>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="grid grid-cols-2 gap-3 pt-4 border-t border-slate-100">
+                        <a href="https://maps.app.goo.gl/WARJDRkQ6GPGkY1U6" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-deepNavy hover:bg-slate-900 text-white text-xs font-semibold shadow-md transition">
+                            <i class="fa-solid fa-map-location-dot"></i> Google Maps
+                        </a>
+                        <button onclick="addToCalendar('Reception')" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-white hover:bg-slate-50 text-slate-700 text-xs font-semibold shadow-sm border border-slate-200 transition">
+                            <i class="fa-regular fa-calendar-plus text-goldAccent"></i> Add Calendar
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Program Timeline -->
+            <div class="glass-stationery rounded-3xl p-5 xs:p-7 sm:p-12 max-w-3xl mx-auto">
+                <div class="text-center mb-8 sm:mb-10">
+                    <span class="font-script text-2xl text-goldAccent">The Pathway of Celebration</span>
+                    <h3 class="font-cinzel text-xl sm:text-2xl font-bold text-deepNavy uppercase tracking-wider">
+                        Program Flow
+                    </h3>
+                </div>
+
+                <div class="relative border-l-2 border-powderBlue ml-2 xs:ml-4 sm:ml-36 space-y-8 sm:space-y-9 pr-1 sm:pr-2">
+                    
+                    <!-- Milestone 1 -->
+                    <div class="relative pl-6">
+                        <div class="absolute -left-[17px] top-0.5 w-8 h-8 rounded-full bg-white border-2 border-royalSky flex items-center justify-center text-xs text-royalSky shadow-md">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+                        <span class="hidden sm:block absolute -left-36 top-1 text-xs font-bold text-deepNavy uppercase">10:00 AM</span>
+                        <span class="sm:hidden text-xs font-bold text-royalSky uppercase block mb-1">10:00 AM</span>
+                        <h4 class="font-cinzel text-base font-bold text-deepNavy">Guest & Godparents Assembly</h4>
+                        <p class="text-xs text-slate-500 mt-1">Arrival of family, godparents, and registration at Cathedral of Our Lady of the Immaculate Conception.</p>
+                    </div>
+
+                    <!-- Milestone 2 -->
+                    <div class="relative pl-6">
+                        <div class="absolute -left-[17px] top-0.5 w-8 h-8 rounded-full bg-white border-2 border-goldAccent flex items-center justify-center text-xs text-goldAccent shadow-md">
+                            <i class="fa-solid fa-water"></i>
+                        </div>
+                        <span class="hidden sm:block absolute -left-36 top-1 text-xs font-bold text-deepNavy uppercase">10:30 AM</span>
+                        <span class="sm:hidden text-xs font-bold text-goldAccent uppercase block mb-1">10:30 AM</span>
+                        <h4 class="font-cinzel text-base font-bold text-deepNavy">Solemn Sacrament of Baptism</h4>
+                        <p class="text-xs text-slate-500 mt-1">Holy oil anointing, baptismal water rites, white garment, and candle procession.</p>
+                    </div>
+
+                    <!-- Milestone 3 -->
+                    <div class="relative pl-6">
+                        <div class="absolute -left-[17px] top-0.5 w-8 h-8 rounded-full bg-white border-2 border-royalSky flex items-center justify-center text-xs text-royalSky shadow-md">
+                            <i class="fa-solid fa-camera-retro"></i>
+                        </div>
+                        <span class="hidden sm:block absolute -left-36 top-1 text-xs font-bold text-deepNavy uppercase">11:30 AM</span>
+                        <span class="sm:hidden text-xs font-bold text-royalSky uppercase block mb-1">11:30 AM</span>
+                        <h4 class="font-cinzel text-base font-bold text-deepNavy">Commemorative Photo Session</h4>
+                        <p class="text-xs text-slate-500 mt-1">Formal altar photos with parents, godparents, and immediate family.</p>
+                    </div>
+
+                    <!-- Milestone 4 -->
+                    <div class="relative pl-6">
+                        <div class="absolute -left-[17px] top-0.5 w-8 h-8 rounded-full bg-white border-2 border-goldAccent flex items-center justify-center text-xs text-goldAccent shadow-md">
+                            <i class="fa-solid fa-champagne-glasses"></i>
+                        </div>
+                        <span class="hidden sm:block absolute -left-36 top-1 text-xs font-bold text-deepNavy uppercase">12:30 PM</span>
+                        <span class="sm:hidden text-xs font-bold text-goldAccent uppercase block mb-1">12:30 PM</span>
+                        <h4 class="font-cinzel text-base font-bold text-deepNavy">Grand Luncheon & Welcome Toast</h4>
+                        <p class="text-xs text-slate-500 mt-1">Festive reception at The Estrada Street, Poblacion (torres compound), welcome cocktails, and buffet feast.</p>
+                    </div>
+
+                    <!-- Milestone 5 -->
+                    <div class="relative pl-6">
+                        <div class="absolute -left-[17px] top-0.5 w-8 h-8 rounded-full bg-white border-2 border-royalSky flex items-center justify-center text-xs text-royalSky shadow-md">
+                            <i class="fa-solid fa-cake-candles"></i>
+                        </div>
+                        <span class="hidden sm:block absolute -left-36 top-1 text-xs font-bold text-deepNavy uppercase">02:00 PM</span>
+                        <span class="sm:hidden text-xs font-bold text-royalSky uppercase block mb-1">02:00 PM</span>
+                        <h4 class="font-cinzel text-base font-bold text-deepNavy">Godparents Blessing & Cake Ceremony</h4>
+                        <p class="text-xs text-slate-500 mt-1">Dedications from Ninongs & Ninangs, cutting of the cake, and gift distribution.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 5. ENTOURAGE: GODPARENTS (NINONG & NINANG) -->
+        <!-- ========================================== -->
+        <section id="entourage" class="space-y-10">
+            <div class="text-center">
+                <span class="font-script text-3xl sm:text-4xl text-goldAccent block">Guardians of Faith & Love</span>
+                <h2 class="font-cinzel text-2xl sm:text-4xl font-bold text-deepNavy uppercase tracking-wider">Godparents</h2>
+                <p class="text-xs text-slate-500 mt-2 max-w-md mx-auto">
+                    Chosen by God and our family to guide Baby Shaevan with prayer, wisdom, and lifelong guidance.
+                </p>
+                <div class="w-16 h-0.5 bg-goldAccent mx-auto mt-3"></div>
+            </div>
+
+            <!-- Filter Controls & Search -->
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 max-w-4xl mx-auto">
+                <div class="flex items-center gap-2 p-1 bg-white/80 rounded-full border border-powderBlue shadow-sm">
+                    <button onclick="filterEntourage('all')" class="entourage-tab active px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-deepNavy text-white transition">All (39)</button>
+                    <button onclick="filterEntourage('ninong')" class="entourage-tab px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider text-slate-600 hover:text-deepNavy transition">Ninongs (18)</button>
+                    <button onclick="filterEntourage('ninang')" class="entourage-tab px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider text-slate-600 hover:text-deepNavy transition">Ninangs (21)</button>
+                </div>
+
+                <!-- Instant Search -->
+                <div class="relative w-full sm:w-64">
+                    <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-xs text-slate-400"></i>
+                    <input type="text" id="entourage-search" oninput="searchEntourage(this.value)" placeholder="Search godparent name..." class="w-full pl-9 pr-4 py-2 rounded-full bg-white/90 border border-powderBlue text-xs text-slate-700 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-goldAccent/40 shadow-sm transition">
+                </div>
+            </div>
+
+            <!-- Godparents Cards Grid -->
+            <div id="entourage-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 max-w-5xl mx-auto">
+                
+                <!-- Ninong 1 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        CG
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Christopher Garcia</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Guiding Shaevan with wisdom, faith, and courage in every step."</p>
+                </div>
+
+                <!-- Ninong 2 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        RT
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Regie Tira</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"May God grant our baby boy good health and endless joy."</p>
+                </div>
+
+                <!-- Ninong 3 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        WT
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Wilfred Tabor</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Building a foundation of faith, integrity, and upright character."</p>
+                </div>
+
+                <!-- Ninong 4 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        AD
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Andrei Dulay</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Always here to support, mentor, and champion his dreams."</p>
+                </div>
+
+                <!-- Ninong 5 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        MA
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Mark Joseph Andrada</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"May God's brightest light illuminate your lifelong journey."</p>
+                </div>
+
+                <!-- Ninong 6 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        JG
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">John Gomer Gomez</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Standing as your protector and brother in Christ forever."</p>
+                </div>
+
+                <!-- Ninong 7 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        PL
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Peter Sean Laxamana</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"May your heart remain pure and filled with Heavenly wonder."</p>
+                </div>
+
+                <!-- Ninong 8 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        CG
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Clark Gamboa</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Guiding you towards strength, perseverance, and honor."</p>
+                </div>
+
+                <!-- Ninong 9 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        RR
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Rojean Reasonda</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"May your steps always be guided by grace and divine favor."</p>
+                </div>
+
+                <!-- Ninong 10 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        JB
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">John Peter Bataan</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Always in our prayers for wisdom, success, and good health."</p>
+                </div>
+
+                <!-- Ninong 11 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        CD
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Christian Dela Cruz</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Proud godfather here to uplift and cheer you on always."</p>
+                </div>
+
+                <!-- Ninong 12 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        JS
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Joaquin Sebial</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"May kindness and bravery accompany you in all your years."</p>
+                </div>
+
+                <!-- Ninong 13 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        FV
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Francis Ventura</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"A steadfast shield and friend through every milestone."</p>
+                </div>
+
+                <!-- Ninong 14 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        GI
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Grant Yuri Ibayy</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Blessings of joy, curiosity, and love for baby Shaevan."</p>
+                </div>
+
+                <!-- Ninong 15 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        LG
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Leonardo Jose Galsim</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Walking beside you in faith, prayer, and brotherly guidance."</p>
+                </div>
+
+                <!-- Ninong 16 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        JD
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Jethro De vera</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"May God pour abundant blessings and peace upon your life."</p>
+                </div>
+
+                <!-- Ninong 17 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        CM
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Carlo Manansala</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Family by blood and godfather by choice, always here for you."</p>
+                </div>
+
+                <!-- Ninong 18 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        CA
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Christiano Angelo Tablada</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Guiding dear Shaevan with steadfast love, wisdom, and honor."</p>
+                </div>
+
+                <!-- Ninong 19 -->
+                <div class="entourage-card ninong glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-royalSky to-sky-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        DF
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-royalSky block">Ninong (Godfather)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Dwyne Fernandez </h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Guiding dear Shaevan with steadfast love, wisdom, and honor."</p>
+                </div>
+
+                <!-- Ninang 1 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        DS
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Danica Ella Siborboro</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Nurturing Shaevan's heart with grace and sweet affection."</p>
+                </div>
+
+                <!-- Ninang 2 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        RG
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Roshiel Garcia</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"A loving aunt and godmother for a lifetime of memories."</p>
+                </div>
+
+                <!-- Ninang 3 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        FN
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Faythbel Nogal</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Surrounding baby Shaevan with sunshine, warmth, and laughter."</p>
+                </div>
+
+                <!-- Ninang 4 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        JG
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Jhenny Gamboa</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Blessing this sweet angel with pure love and devotion."</p>
+                </div>
+
+                <!-- Ninang 5 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        BM
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Beverly Mapalo</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"May your days be filled with sweet innocence and wonder."</p>
+                </div>
+
+                <!-- Ninang 6 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        GW
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Gillian Wee</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Watching over you with gentle prayers and tender affection."</p>
+                </div>
+
+                <!-- Ninang 7 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        MD
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Mich De vera</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Praying for your bright future and endless happiness."</p>
+                </div>
+
+                <!-- Ninang 8 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        SP
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Sheen Parayno</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"May God's angels always guard and protect you wherever you go."</p>
+                </div>
+
+                <!-- Ninang 9 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        ER
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Eunice Ramiscal</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Treasuring every milestone of your blessed childhood."</p>
+                </div>
+
+                <!-- Ninang 10 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        JM
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Janna Madriaga</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Bringing warmth, joy, and guidance to your sweet journey."</p>
+                </div>
+
+                <!-- Ninang 11 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        AD
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Ashley Donceras</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Always here with open arms, hugs, and heartfelt prayers."</p>
+                </div>
+
+                <!-- Ninang 12 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        JB
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Janelle Baga</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"May you grow surrounded by God's infinite tenderness."</p>
+                </div>
+
+                <!-- Ninang 13 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        AA
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Abigail Armendez</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Cherishing you with lifelong love, guidance, and prayers."</p>
+                </div>
+
+                <!-- Ninang 14 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        KT
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Kasandra Torres</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"May God shower you with wisdom, beauty, and grace."</p>
+                </div>
+
+                <!-- Ninang 15 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        JS
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Jaja Saripada</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Loving godmother forever devoted to your happiness."</p>
+                </div>
+
+                <!-- Ninang 16 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        CD
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Carla De leon</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"A beacon of comfort, wisdom, and sweetness in your life."</p>
+                </div>
+
+                <!-- Ninang 17 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        FV
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Frea Villegas</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"May the holy spirit guide your heart to boundless joy."</p>
+                </div>
+
+                <!-- Ninang 18 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        MP
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Manisha Pal</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Blessings of vibrant health, sweet laughter, and peace."</p>
+                </div>
+
+                <!-- Ninang 19 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        HQ
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Haezel Quinangon</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Always here to shower you with kisses and gentle prayers."</p>
+                </div>
+
+                <!-- Ninang 20 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        TY
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Thania Mae Yanguas</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"May your path be paved with kindness and abundant grace."</p>
+                </div>
+
+                <!-- Ninang 21 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        RE
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Rubylyn Esquibal</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Proud and honored to guide you in faith and unconditional love."</p>
+                </div>
+
+                  <!-- Ninang 21 -->
+                <div class="entourage-card ninang glass-stationery p-5 rounded-2xl text-center space-y-3 hover:-translate-y-1 transition-all duration-300">
+                    <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-300 text-white font-cinzel font-bold text-lg flex items-center justify-center mx-auto shadow-md border-2 border-white">
+                        ML
+                    </div>
+                    <div>
+                        <span class="text-[10px] font-bold uppercase tracking-widest text-goldAccent block">Ninang (Godmother)</span>
+                        <h4 class="font-cinzel font-bold text-deepNavy text-sm mt-0.5">Mercy Lantano</h4>
+                    </div>
+                    <p class="text-[11px] text-slate-500 font-serif italic">"Proud and honored to guide you in faith and unconditional love."</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 6. PHOTO GALLERY & MEMORIES WITH LIGHTBOX  -->
+        <!-- ========================================== -->
+        <section id="gallery" class="space-y-8">
+            <div class="text-center">
+                <span class="font-script text-3xl sm:text-4xl text-goldAccent block">Moments of Pure Grace</span>
+                <h2 class="font-cinzel text-2xl sm:text-4xl font-bold text-deepNavy uppercase tracking-wider">Photo Gallery</h2>
+                <div class="w-16 h-0.5 bg-goldAccent mx-auto mt-2"></div>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="flex flex-wrap justify-center gap-2">
+                <button onclick="filterGallery('all')" class="gallery-tab active px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-deepNavy text-white transition shadow-sm">All</button>
+                <button onclick="filterGallery('newborn')" class="gallery-tab px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-white text-slate-600 hover:bg-slate-100 transition shadow-sm">Newborn</button>
+                <button onclick="filterGallery('prep')" class="gallery-tab px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-white text-slate-600 hover:bg-slate-100 transition shadow-sm">Baptism Prep</button>
+                <button onclick="filterGallery('family')" class="gallery-tab px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider bg-white text-slate-600 hover:bg-slate-100 transition shadow-sm">Family & Love</button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Image Item 1: Using 1pic.jpg with fallback -->
+                <div class="gallery-item newborn glass-stationery p-3 rounded-2xl hover:scale-[1.02] transition-transform duration-300 group cursor-pointer" onclick="openLightbox('1pic.jpg', 'Joyfull Baby Shaevan')">
+                    <div class="aspect-4/3 rounded-xl overflow-hidden relative bg-slate-100">
+                        <img src="1pic.jpg" alt="Baby Shaevan" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1555252333-9f8e92e65df9?auto=format&fit=crop&w=800&q=80';">
+                        <div class="absolute inset-0 bg-deepNavy/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-2xl">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </div>
+                    </div>
+                    <p class="text-xs font-cinzel text-deepNavy mt-3 text-center font-semibold">Sweet Baby Shaevan</p>
+                </div>
+
+                <!-- Image Item 2 -->
+                <div class="gallery-item prep glass-stationery p-3 rounded-2xl hover:scale-[1.02] transition-transform duration-300 group cursor-pointer" onclick="openLightbox('123.jpg', 'Sweet 2nd Birth Month of Shaevan')">
+                    <div class="aspect-4/3 rounded-xl overflow-hidden relative bg-slate-100">
+                        <img src="123.jpg" alt="Prep" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-deepNavy/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-2xl">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </div>
+                    </div>
+                    <p class="text-xs font-cinzel text-deepNavy mt-3 text-center font-semibold">Sweet 2nd Birth Month of Shaevan</p>
+                </div>
+
+                <!-- Image Item 3 -->
+                <div class="gallery-item family glass-stationery p-3 rounded-2xl hover:scale-[1.02] transition-transform duration-300 group cursor-pointer" onclick="openLightbox('cute.jpg', 'Parents Tender Love')">
+                    <div class="aspect-4/3 rounded-xl overflow-hidden relative bg-slate-100">
+                        <img src="cute.jpg" alt="Family" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-deepNavy/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-2xl">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </div>
+                    </div>
+                    <p class="text-xs font-cinzel text-deepNavy mt-3 text-center font-semibold">Cute picture of Baby Shaevan</p>
+                </div>
+
+            <!-- Add Custom Photo Button -->
+            <div class="text-center pt-2">
+                <button onclick="togglePhotoModal()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white hover:bg-slate-50 text-deepNavy text-xs font-semibold shadow-luxury border border-powderBlue transition">
+                    <i class="fa-solid fa-plus text-goldAccent"></i> Add Photo Link to Gallery
+                </button>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 7. DRESS CODE & GIFT GUIDELINES            -->
+        <!-- ========================================== -->
+        <section id="guidelines" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <!-- Dress Code Card -->
+            <div class="glass-stationery p-7 sm:p-9 rounded-3xl space-y-6">
+                <div class="flex items-center gap-3 border-b border-powderBlue pb-4">
+                    <div class="w-10 h-10 rounded-full bg-powderBlue text-royalSky flex items-center justify-center font-bold">
+                        <i class="fa-solid fa-shirt"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-cinzel text-xl font-bold text-deepNavy uppercase tracking-wider">Dress Code</h3>
+                        <p class="text-[11px] text-slate-500">Formal / Sunday Smart Casual Attire</p>
+                    </div>
+                </div>
+
+                <p class="text-xs text-slate-600 leading-relaxed">
+                    We invite you to celebrate with us wearing our official christening color palette of serene sky, pure white, and warm gold accents:
+                </p>
+
+                <!-- Swatches -->
+                <div class="grid grid-cols-4 gap-2 text-center pt-2">
+                    <div onclick="copyColor('#FFFFFF', 'Pure White')" class="cursor-pointer group">
+                        <div class="w-12 h-12 rounded-full bg-white border-2 border-slate-200 shadow-sm mx-auto mb-1 group-hover:scale-110 transition"></div>
+                        <span class="text-[10px] text-slate-600 font-bold block">Pure White</span>
+                        <span class="text-[9px] text-slate-400">#FFFFFF</span>
+                    </div>
+                    <div onclick="copyColor('#CBE1F7', 'Powder Blue')" class="cursor-pointer group">
+                        <div class="w-12 h-12 rounded-full bg-[#CBE1F7] border-2 border-white shadow-sm mx-auto mb-1 group-hover:scale-110 transition"></div>
+                        <span class="text-[10px] text-slate-600 font-bold block">Powder Blue</span>
+                        <span class="text-[9px] text-slate-400">#CBE1F7</span>
+                    </div>
+                    <div onclick="copyColor('#E2EEF8', 'Soft Mist')" class="cursor-pointer group">
+                        <div class="w-12 h-12 rounded-full bg-[#E2EEF8] border-2 border-white shadow-sm mx-auto mb-1 group-hover:scale-110 transition"></div>
+                        <span class="text-[10px] text-slate-600 font-bold block">Soft Mist</span>
+                        <span class="text-[9px] text-slate-400">#E2EEF8</span>
+                    </div>
+                    <div onclick="copyColor('#D4AF37', 'Subtle Gold')" class="cursor-pointer group">
+                        <div class="w-12 h-12 rounded-full bg-[#D4AF37] border-2 border-white shadow-sm mx-auto mb-1 group-hover:scale-110 transition"></div>
+                        <span class="text-[10px] text-slate-600 font-bold block">Subtle Gold</span>
+                        <span class="text-[9px] text-slate-400">#D4AF37</span>
+                    </div>
+                </div>
+
+                <div class="p-3.5 rounded-2xl bg-powderBlue/25 border border-powderBlue text-[11px] text-slate-600 space-y-1">
+                    <p><strong>Gentlemen:</strong> Barong Tagalog or Smart collared shirt with slacks.</p>
+                    <p><strong>Ladies:</strong> Modest dresses or stylish smart casual wear suited for church reverence.</p>
+                </div>
+            </div>
+
+            <!-- Gift Guide & Baby Wishlist Card -->
+            <div class="glass-stationery p-7 sm:p-9 rounded-3xl space-y-6 flex flex-col justify-between">
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between border-b border-powderBlue pb-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-amber-100 text-goldAccent flex items-center justify-center font-bold">
+                                <i class="fa-solid fa-gift"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-cinzel text-xl font-bold text-deepNavy uppercase tracking-wider">Gift Guide</h3>
+                                <p class="text-[11px] text-slate-500">Curated Wishlist for Baby Shaevan</p>
+                            </div>
+                        </div>
+                        <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-powderBlue/40 text-[10px] font-bold text-deepNavy uppercase tracking-wider">
+                            <i class="fa-solid fa-heart text-goldAccent"></i> Wishlist
+                        </span>
+                    </div>
+
+                    <p class="text-xs text-slate-600 leading-relaxed font-serif text-sm italic">
+                        "Your loving prayers and presence are the greatest gift. For loved ones who wish to bless Shaevan with essentials, here is our curated guide:"
+                    </p>
+
+                    <!-- 6 Specific Curated Wishlist Items -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+                        <div class="p-2.5 rounded-xl bg-white/90 border border-powderBlue shadow-sm flex items-center gap-2.5 hover:border-goldAccent/50 transition">
+                            <span class="w-7 h-7 rounded-lg bg-powderBlue/40 text-royalSky flex items-center justify-center text-xs shrink-0">
+                                <i class="fa-solid fa-baby"></i>
+                            </span>
+                            <div class="min-w-0">
+                                <span class="text-xs font-bold text-deepNavy block leading-tight">EQ Pants size Large</span>
+                                <span class="text-[10px] text-slate-400">Diaper Essentials</span>
+                            </div>
+                        </div>
+
+                        <div class="p-2.5 rounded-xl bg-white/90 border border-powderBlue shadow-sm flex items-center gap-2.5 hover:border-goldAccent/50 transition">
+                            <span class="w-7 h-7 rounded-lg bg-amber-50 text-goldAccent flex items-center justify-center text-xs shrink-0">
+                                <i class="fa-solid fa-shirt"></i>
+                            </span>
+                            <div class="min-w-0">
+                                <span class="text-xs font-bold text-deepNavy block leading-tight">Clothes 12months+</span>
+                                <span class="text-[10px] text-slate-400">Baby Outfits & Onesies</span>
+                            </div>
+                        </div>
+
+                        <div class="p-2.5 rounded-xl bg-white/90 border border-powderBlue shadow-sm flex items-center gap-2.5 hover:border-goldAccent/50 transition">
+                            <span class="w-7 h-7 rounded-lg bg-powderBlue/40 text-royalSky flex items-center justify-center text-xs shrink-0">
+                                <i class="fa-solid fa-box-tissue"></i>
+                            </span>
+                            <div class="min-w-0">
+                                <span class="text-xs font-bold text-deepNavy block leading-tight">EQ Wipes</span>
+                                <span class="text-[10px] text-slate-400">Gentle Baby Wipes</span>
+                            </div>
+                        </div>
+
+                        <div class="p-2.5 rounded-xl bg-white/90 border border-powderBlue shadow-sm flex items-center gap-2.5 hover:border-goldAccent/50 transition">
+                            <span class="w-7 h-7 rounded-lg bg-amber-50 text-goldAccent flex items-center justify-center text-xs shrink-0">
+                                <i class="fa-solid fa-shapes"></i>
+                            </span>
+                            <div class="min-w-0">
+                                <span class="text-xs font-bold text-deepNavy block leading-tight">Educational toys</span>
+                                <span class="text-[10px] text-slate-400">Sensory & Brain Growth</span>
+                            </div>
+                        </div>
+
+                        <div class="p-2.5 rounded-xl bg-white/90 border border-powderBlue shadow-sm flex items-center gap-2.5 hover:border-goldAccent/50 transition">
+                            <span class="w-7 h-7 rounded-lg bg-powderBlue/40 text-royalSky flex items-center justify-center text-xs shrink-0">
+                                <i class="fa-solid fa-bottle-droplet"></i>
+                            </span>
+                            <div class="min-w-0">
+                                <span class="text-xs font-bold text-deepNavy block leading-tight">Kleenfant Nipple bottle cleanser</span>
+                                <span class="text-[10px] text-slate-400">Safe Baby Bottle Cleanser</span>
+                            </div>
+                        </div>
+
+                        <div class="p-2.5 rounded-xl bg-white/90 border border-powderBlue shadow-sm flex items-center gap-2.5 hover:border-goldAccent/50 transition">
+                            <span class="w-7 h-7 rounded-lg bg-amber-50 text-goldAccent flex items-center justify-center text-xs shrink-0">
+                                <i class="fa-solid fa-soap"></i>
+                            </span>
+                            <div class="min-w-0">
+                                <span class="text-xs font-bold text-deepNavy block leading-tight">Kleenfant Laundry Detergent</span>
+                                <span class="text-[10px] text-slate-400">Gentle Baby Detergent</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-4 border-t border-powderBlue/60 space-y-2">
+                    <p class="text-[11px] text-slate-500 text-center">
+                        Or if you prefer a monetary blessing for Shaevan's savings fund:
+                    </p>
+                    <button onclick="toggleEnvelopeModal()" class="w-full py-3.5 rounded-2xl bg-gradient-to-r from-goldAccent via-amber-500 to-goldAccent text-white font-bold text-xs uppercase tracking-widest shadow-lg hover:brightness-105 transition flex items-center justify-center gap-2 active:scale-98">
+                        <i class="fa-solid fa-envelope-open-text"></i> Digital Red Envelope (MariBank & GCash)
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 8. RSVP & LIVE GUESTBOOK WISHES WALL       -->
+        <!-- ========================================== -->
+        <section id="rsvp" class="space-y-14">
+            
+            <!-- RSVP Form Container -->
+            <div class="glass-stationery-gold p-8 sm:p-12 rounded-3xl max-w-2xl mx-auto shadow-luxury border-t-4 border-t-goldAccent ornate-corners">
+                <div class="text-center mb-8">
+                    <span class="font-script text-3xl sm:text-4xl text-goldAccent block">Your Warm Presence</span>
+                    <h2 class="font-cinzel text-2xl sm:text-3xl font-bold text-deepNavy uppercase tracking-wider">RSVP Confirmation</h2>
+                    <p class="text-xs text-slate-500 mt-1">Kindly confirm your attendance on or before <strong>December 14, 2026</strong></p>
+                </div>
+
+                <form id="rsvp-form" onsubmit="handleRSVPSubmit(event)" class="space-y-5">
+                    <div>
+                        <label class="block text-xs font-bold text-deepNavy uppercase tracking-wider mb-2">Full Guest / Family Name *</label>
+                        <input type="text" id="guest-name" required placeholder="e.g. Atty. Christian Del Rosario & Family" class="w-full px-4 py-3 rounded-xl bg-white border border-powderBlue text-sm text-slate-700 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-goldAccent/50 transition">
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-deepNavy uppercase tracking-wider mb-2">Attendance Confirmation *</label>
+                            <select id="guest-attendance" required class="w-full px-4 py-3 rounded-xl bg-white border border-powderBlue text-sm text-slate-700 focus:outline-none focus:ring-2 focus:ring-goldAccent/50 transition">
+                                <option value="Attending">Joyfully Accepts with Grace</option>
+                                <option value="Declined">Regretfully Declines with Prayers</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-deepNavy uppercase tracking-wider mb-2">Number of Seats Reserved</label>
+                            <input type="number" id="guest-count" min="1" max="5" value="1" class="w-full px-4 py-3 rounded-xl bg-white border border-powderBlue text-sm text-slate-700 focus:outline-none focus:ring-2 focus:ring-goldAccent/50 transition">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-deepNavy uppercase tracking-wider mb-2">Dietary Restrictions or Notes</label>
+                        <input type="text" id="guest-diet" placeholder="e.g. Vegetarian, Seafood allergy, None" class="w-full px-4 py-3 rounded-xl bg-white border border-powderBlue text-sm text-slate-700 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-goldAccent/50 transition">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-deepNavy uppercase tracking-wider mb-2">Message & Prayer for Baby Shaevan</label>
+                        <textarea id="guest-message" rows="3" placeholder="Write your heartfelt blessing, scripture, or message..." class="w-full px-4 py-3 rounded-xl bg-white border border-powderBlue text-sm text-slate-700 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-goldAccent/50 transition"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-4 rounded-xl bg-deepNavy hover:bg-slate-900 text-white font-cinzel font-bold text-xs uppercase tracking-widest shadow-luxury hover:scale-[1.01] active:scale-98 transition duration-300">
+                        Confirm Attendance & Send Blessing
+                    </button>
+                </form>
+            </div>
+
+            <!-- Live Guestbook Wishes Wall -->
+            <div id="wishes" class="space-y-6 pt-6">
+                <div class="text-center">
+                    <span class="font-script text-3xl sm:text-4xl text-goldAccent block">Blessings from the Heart</span>
+                    <h2 class="font-cinzel text-2xl sm:text-3xl font-bold text-deepNavy uppercase tracking-wider">Guestbook of Prayers</h2>
+                    <div class="w-16 h-0.5 bg-goldAccent mx-auto mt-2"></div>
+                </div>
+
+                <div id="wishes-wall" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    
+
+        </section>
+
+        <!-- FOOTER DEDICATION -->
+        <footer class="text-center pt-16 border-t border-powderBlue/60 space-y-3 text-slate-500">
+            <div class="w-10 h-10 rounded-full bg-white shadow-sm border border-goldAccent/30 text-goldAccent flex items-center justify-center mx-auto text-sm">
+                <i class="fa-solid fa-cross"></i>
+            </div>
+            <h4 class="font-cinzel text-sm font-bold tracking-widest text-deepNavy uppercase">Shaevan Iverson Manansala</h4>
+            <p class="text-xs font-serif italic">December 14, 2026 • Urdaneta City, Pangasinan</p>
+            <p class="text-[10px] text-slate-400 uppercase tracking-widest">With Everlasting Love, The Manansala Family</p>
+        </footer>
+
+    </main>
+
+    <!-- ========================================== -->
+    <!-- 9. RESPONSIVE FLOATING DOCK NAVIGATION     -->
+    <!-- ========================================== -->
+    <nav class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 glass-stationery px-4 xs:px-5 py-2.5 rounded-full shadow-luxury-lg flex items-center justify-center gap-4 xs:gap-5 sm:gap-7 text-slate-600 border border-white/95 max-w-[95vw]">
+        <a href="#home" class="nav-item hover:text-royalSky transition text-center group" title="Home">
+            <i class="fa-solid fa-house text-sm group-hover:scale-110 transition-transform"></i>
+            <span class="hidden sm:block text-[9px] font-bold uppercase mt-0.5">Home</span>
+        </a>
+        <a href="#details" class="nav-item hover:text-royalSky transition text-center group" title="Details">
+            <i class="fa-solid fa-calendar-day text-sm group-hover:scale-110 transition-transform"></i>
+            <span class="hidden sm:block text-[9px] font-bold uppercase mt-0.5">Details</span>
+        </a>
+        <a href="#entourage" class="nav-item hover:text-royalSky transition text-center group" title="Entourage">
+            <i class="fa-solid fa-user-group text-sm group-hover:scale-110 transition-transform"></i>
+            <span class="hidden sm:block text-[9px] font-bold uppercase mt-0.5">Entourage</span>
+        </a>
+        <a href="#gallery" class="nav-item hover:text-royalSky transition text-center group" title="Gallery">
+            <i class="fa-solid fa-images text-sm group-hover:scale-110 transition-transform"></i>
+            <span class="hidden sm:block text-[9px] font-bold uppercase mt-0.5">Gallery</span>
+        </a>
+        <a href="#rsvp" class="nav-item hover:text-royalSky transition text-center group" title="RSVP">
+            <i class="fa-solid fa-envelope text-sm group-hover:scale-110 transition-transform"></i>
+            <span class="hidden sm:block text-[9px] font-bold uppercase mt-0.5">RSVP</span>
+        </a>
+    </nav>
+
+    <!-- ========================================== -->
+    <!-- MODAL 1: DIGITAL RED ENVELOPE (ANG PAO)    -->
+    <!-- ========================================== -->
+    <div id="envelope-modal" class="fixed inset-0 z-50 hidden bg-slate-950/70 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="glass-stationery bg-white/98 rounded-3xl max-w-md w-full p-6 sm:p-8 text-center relative space-y-6 shadow-2xl border-2 border-goldLight ornate-corners">
+            <button onclick="toggleEnvelopeModal()" class="absolute top-4 right-4 text-slate-400 hover:text-deepNavy text-lg">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="w-14 h-14 rounded-full bg-gradient-to-tr from-goldAccent to-amber-200 text-white flex items-center justify-center mx-auto text-2xl shadow-md">
+                <i class="fa-solid fa-gift"></i>
+            </div>
+
+            <div>
+                <span class="font-script text-2xl text-goldAccent block">Digital Red Envelope</span>
+                <h3 class="font-cinzel text-xl font-bold text-deepNavy uppercase tracking-wider">Baby Shaevan's Savings</h3>
+                <p class="text-xs text-slate-500 mt-1">For loved ones who wish to gift a monetary token to Shaevan's future fund:</p>
+            </div>
+
+            <!-- Tab Buttons for Accounts (MariBank & GCash Only) -->
+            <div class="flex rounded-xl bg-slate-100 p-1 text-xs font-bold text-slate-600 gap-1.5">
+                <button onclick="showGiftTab('mari')" id="tab-mari" class="gift-tab active flex-1 py-2 rounded-lg bg-white text-deepNavy shadow-sm transition flex items-center justify-center gap-1.5">
+                    <i class="fa-solid fa-building-columns text-orange-500"></i> MariBank
+                </button>
+                <button onclick="showGiftTab('gcash')" id="tab-gcash" class="gift-tab flex-1 py-2 rounded-lg text-slate-600 hover:text-deepNavy transition flex items-center justify-center gap-1.5">
+                    <i class="fa-solid fa-mobile-screen-button text-blue-500"></i> GCash
+                </button>
+            </div>
+
+            <!-- Tab Content Display -->
+            <div id="gift-card-display" class="bg-gradient-to-br from-slate-50 to-powderBlue/20 p-5 rounded-2xl border border-powderBlue text-left space-y-3">
+                <div class="flex justify-between items-center border-b border-slate-200/60 pb-2">
+                    <div>
+                        <span id="gift-channel-label" class="text-[10px] text-slate-400 font-bold uppercase">Digital Banking</span>
+                        <p id="gift-channel-name" class="text-sm font-bold text-deepNavy">MariBank Philippines</p>
+                    </div>
+                    <button id="gift-copy-btn" onclick="copyGiftNumber()" class="px-3 py-1 rounded-full bg-royalSky text-white text-xs font-semibold hover:bg-blue-700 transition">
+                        <i class="fa-regular fa-copy"></i> Copy
+                    </button>
+                </div>
+                <div>
+                    <span class="text-[10px] text-slate-400 font-bold uppercase">Account Number</span>
+                    <p id="gift-account-number" class="text-base font-mono font-bold text-deepNavy tracking-wider">0000-1234-5678</p>
+                </div>
+                <div>
+                    <span class="text-[10px] text-slate-400 font-bold uppercase">Account Name</span>
+                    <p class="text-xs font-semibold text-slate-700">Shaevan Iverson Manansala (ITF Parents)</p>
+                </div>
+            </div>
+
+            <p class="text-[11px] text-slate-400 italic font-serif">
+                "May God bless your generosity tenfold. Thank you for your heartfelt love!"
+            </p>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- MODAL 2: LIGHTBOX PREVIEW MODAL            -->
+    <!-- ========================================== -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-slate-950/95 backdrop-blur-md flex items-center justify-center p-4" onclick="closeLightbox()">
+        <div class="relative max-w-4xl w-full text-center" onclick="event.stopPropagation()">
+            <button onclick="closeLightbox()" class="absolute -top-12 right-0 text-white hover:text-goldAccent text-2xl">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <img id="lightbox-img" src="" alt="Zoomed view" class="max-h-[75vh] mx-auto rounded-2xl shadow-2xl object-contain border-2 border-white/20">
+            <p id="lightbox-caption" class="text-white font-cinzel text-lg italic mt-4"></p>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- MODAL 3: CUSTOM PHOTO LINK MODAL           -->
+    <!-- ========================================== -->
+    <div id="photo-modal" class="fixed inset-0 z-50 hidden bg-slate-900/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="glass-stationery bg-white/98 rounded-3xl max-w-md w-full p-6 sm:p-8 relative space-y-4 shadow-2xl border border-powderBlue">
+            <button onclick="togglePhotoModal()" class="absolute top-4 right-4 text-slate-400 hover:text-deepNavy text-lg">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 class="font-cinzel text-xl font-bold text-deepNavy uppercase tracking-wider">Add Photo To Gallery</h3>
+            <p class="text-xs text-slate-500">Share your favorite snapshot of Baby Shaevan or the family:</p>
+            
+            <form onsubmit="addCustomPhoto(event)" class="space-y-3">
+                <div>
+                    <label class="block text-[11px] font-bold text-deepNavy uppercase mb-1">Image URL</label>
+                    <input type="url" id="photo-url" required placeholder="https://example.com/photo.jpg" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-powderBlue text-xs focus:outline-none focus:ring-2 focus:ring-royalSky">
+                </div>
+                <div>
+                    <label class="block text-[11px] font-bold text-deepNavy uppercase mb-1">Photo Caption</label>
+                    <input type="text" id="photo-caption" required placeholder="e.g. First Family Smile" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-powderBlue text-xs focus:outline-none focus:ring-2 focus:ring-royalSky">
+                </div>
+                <div>
+                    <label class="block text-[11px] font-bold text-deepNavy uppercase mb-1">Category</label>
+                    <select id="photo-category" class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-powderBlue text-xs focus:outline-none focus:ring-2 focus:ring-royalSky">
+                        <option value="newborn">Newborn</option>
+                        <option value="prep">Baptism Prep</option>
+                        <option value="family">Family & Love</option>
+                    </select>
+                </div>
+                <button type="submit" class="w-full py-3 rounded-xl bg-deepNavy hover:bg-slate-900 text-white font-cinzel font-bold text-xs uppercase tracking-wider shadow-md transition">
+                    Publish to Gallery
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- NOTIFICATION TOAST -->
+    <div id="toast" class="fixed top-20 right-4 z-50 hidden glass-stationery px-5 py-3 rounded-2xl shadow-luxury-lg text-xs font-semibold text-deepNavy border-l-4 border-l-goldAccent transition-all duration-300">
+        <div class="flex items-center gap-2">
+            <i class="fa-solid fa-circle-check text-goldAccent"></i>
+            <span id="toast-message">Action successful!</span>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- JAVASCRIPT LOGIC & LULLABY SYNTHESIZER     -->
+    <!-- ========================================== -->
+    <script>
+        // --- Web Audio API Authentic Music Box Lullaby (Brahms' Lullaby / Wiegenlied) ---
+        let audioCtx = null;
+        let isPlayingAudio = false;
+        let musicTimer = null;
+        let noteIndex = 0;
+
+        // Frequencies for Brahms' Lullaby (Wiegenlied)
+        const lullabyScore = [
+            { f: 392.00, d: 0.5 },  // G4
+            { f: 392.00, d: 0.5 },  // G4
+            { f: 466.16, d: 1.0 },  // Bb4
+            { f: 392.00, d: 0.5 },  // G4
+            { f: 392.00, d: 0.5 },  // G4
+            { f: 466.16, d: 1.0 },  // Bb4
+            { f: 392.00, d: 0.5 },  // G4
+            { f: 466.16, d: 0.5 },  // Bb4
+            { f: 622.25, d: 1.0 },  // Eb5
+            { f: 587.33, d: 0.8 },  // D5
+            { f: 523.25, d: 0.6 },  // C5
+            { f: 523.25, d: 0.6 },  // C5
+            { f: 466.16, d: 1.2 },  // Bb4
+            { f: 349.23, d: 0.5 },  // F4
+            { f: 392.00, d: 0.5 },  // G4
+            { f: 440.00, d: 0.8 },  // A4
+            { f: 349.23, d: 0.5 },  // F4
+            { f: 392.00, d: 0.5 },  // G4
+            { f: 440.00, d: 0.8 },  // A4
+            { f: 349.23, d: 0.5 },  // F4
+            { f: 440.00, d: 0.5 },  // A4
+            { f: 587.33, d: 1.0 },  // D5
+            { f: 523.25, d: 0.8 },  // C5
+            { f: 466.16, d: 0.8 },  // Bb4
+            { f: 587.33, d: 0.8 },  // D5
+            { f: 622.25, d: 1.5 }   // Eb5
+        ];
+
+        function playMusicBoxChime(freq, duration) {
+            if (!audioCtx) return;
+            try {
+                const now = audioCtx.currentTime;
+
+                // Main bell sine wave
+                const osc1 = audioCtx.createOscillator();
+                const osc2 = audioCtx.createOscillator(); // harmonic chime
+                const gain = audioCtx.createGain();
+
+                osc1.type = 'sine';
+                osc1.frequency.setValueAtTime(freq, now);
+
+                // Octave shimmer overtone
+                osc2.type = 'sine';
+                osc2.frequency.setValueAtTime(freq * 2.02, now);
+
+                gain.gain.setValueAtTime(0.08, now);
+                gain.gain.exponentialRampToValueAtTime(0.0001, now + duration + 1.8);
+
+                osc1.connect(gain);
+                osc2.connect(gain);
+                gain.connect(audioCtx.destination);
+
+                osc1.start(now);
+                osc2.start(now);
+                osc1.stop(now + duration + 1.8);
+                osc2.stop(now + duration + 1.8);
+            } catch (err) {
+                console.error(err);
+            }
+        }
+
+        function playNextLullabyNote() {
+            if (!isPlayingAudio) return;
+            const note = lullabyScore[noteIndex];
+            playMusicBoxChime(note.f, note.d);
+            noteIndex = (noteIndex + 1) % lullabyScore.length;
+            musicTimer = setTimeout(playNextLullabyNote, note.d * 900);
+        }
+
+        function toggleAudio() {
+            if (!audioCtx) {
+                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            }
+
+            const icon = document.getElementById('music-icon');
+            const label = document.getElementById('music-label');
+            const bars = document.getElementById('music-bars');
+
+            if (!isPlayingAudio) {
+                if (audioCtx.state === 'suspended') {
+                    audioCtx.resume();
+                }
+                isPlayingAudio = true;
+                icon.className = 'fa-solid fa-pause text-goldAccent';
+                label.textContent = 'Playing';
+                bars.classList.remove('hidden');
+                bars.classList.add('inline-flex');
+                playNextLullabyNote();
+            } else {
+                isPlayingAudio = false;
+                clearTimeout(musicTimer);
+                icon.className = 'fa-solid fa-music text-goldAccent';
+                label.textContent = 'Lullaby';
+                bars.classList.add('hidden');
+                bars.classList.remove('inline-flex');
+            }
+        }
+
+        // --- Envelope Opening Sequence ---
+        function openEnvelope() {
+            const envelope = document.getElementById('envelope-box');
+            const overlay = document.getElementById('envelope-overlay');
+
+            envelope.classList.add('is-open');
+
+            // Trigger gentle celebratory confetti
+            triggerBlessingConfetti();
+
+            // Auto-start lullaby music
+            if (!isPlayingAudio) {
+                toggleAudio();
+            }
+
+            setTimeout(() => {
+                overlay.classList.add('opacity-0', 'pointer-events-none');
+                setTimeout(() => {
+                    overlay.style.display = 'none';
+                }, 1000);
+            }, 1600);
+        }
+
+        function skipEnvelope() {
+            const overlay = document.getElementById('envelope-overlay');
+            overlay.classList.add('opacity-0', 'pointer-events-none');
+            setTimeout(() => {
+                overlay.style.display = 'none';
+            }, 800);
+            if (!isPlayingAudio) {
+                toggleAudio();
+            }
+        }
+
+        function reopenEnvelope() {
+            const overlay = document.getElementById('envelope-overlay');
+            const envelope = document.getElementById('envelope-box');
+            envelope.classList.remove('is-open');
+            overlay.style.display = 'flex';
+            setTimeout(() => {
+                overlay.classList.remove('opacity-0', 'pointer-events-none');
+            }, 50);
+        }
+
+        // --- Golden Star & Sparkle Confetti ---
+        function triggerBlessingConfetti() {
+            if (typeof confetti === 'function') {
+                confetti({
+                    particleCount: 45,
+                    spread: 70,
+                    origin: { y: 0.6 },
+                    colors: ['#D4AF37', '#CBE1F7', '#FFFFFF', '#F3E5AB']
+                });
+            }
+        }
+
+        // --- Countdown Timer Logic ---
+        // Holy Baptism & Christening of Shaevan Iverson Manansala: Monday, December 14, 2026 at 10:00 AM (PST / UTC+8)
+        const eventDate = new Date("2026-12-14T10:00:00+08:00").getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const difference = eventDate - now;
+
+            const daysEl = document.getElementById('cd-days');
+            const hoursEl = document.getElementById('cd-hours');
+            const minsEl = document.getElementById('cd-minutes');
+            const secsEl = document.getElementById('cd-seconds');
+            const badgeEl = document.getElementById('cd-status-badge');
+
+            if (!daysEl || !hoursEl || !minsEl || !secsEl) return;
+
+            if (difference > 0) {
+                const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+                daysEl.textContent = String(days).padStart(2, '0');
+                hoursEl.textContent = String(hours).padStart(2, '0');
+                minsEl.textContent = String(minutes).padStart(2, '0');
+                secsEl.textContent = String(seconds).padStart(2, '0');
+            } else {
+                daysEl.textContent = '00';
+                hoursEl.textContent = '00';
+                minsEl.textContent = '00';
+                secsEl.textContent = '00';
+                if (badgeEl) {
+                    badgeEl.innerHTML = '<i class="fa-solid fa-cake-candles text-goldAccent"></i> <span>Today is the Blessed Celebration!</span>';
+                }
+            }
+        }
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // --- Scripture Verses Switcher ---
+        const verses = [
+            {
+                text: '"For this child I prayed, and the Lord has granted me my petition that I made to him. Therefore I have given him to the Lord. As long as he lives, he is given to the Lord."',
+                ref: '— 1 Samuel 1:27-28'
+            },
+            {
+                text: '"The Lord bless you and keep you; the Lord make his face shine upon you and be gracious to you; the Lord turn his face toward you and give you peace."',
+                ref: '— Numbers 6:24-26'
+            },
+            {
+                text: '"Jesus said, \'Let the little children come to me, and do not hinder them, for the kingdom of heaven belongs to such as these.\'"',
+                ref: '— Matthew 19:14'
+            },
+            {
+                text: '"Children are a heritage from the Lord, offspring a reward from him. Like arrows in the hands of a warrior are children born in one’s youth."',
+                ref: '— Psalm 127:3-4'
+            }
+        ];
+
+        function switchVerse(index) {
+            const content = document.getElementById('verse-content');
+            const btns = document.querySelectorAll('.verse-btn');
+            
+            btns.forEach((b, i) => {
+                if (i === index) {
+                    b.classList.remove('bg-white', 'text-slate-600');
+                    b.classList.add('bg-deepNavy', 'text-white');
+                } else {
+                    b.classList.remove('bg-deepNavy', 'text-white');
+                    b.classList.add('bg-white', 'text-slate-600');
+                }
+            });
+
+            content.style.opacity = '0';
+            setTimeout(() => {
+                document.getElementById('verse-text').textContent = verses[index].text;
+                document.getElementById('verse-ref').textContent = verses[index].ref;
+                content.style.opacity = '1';
+            }, 300);
+        }
+
+        // --- Entourage Filter & Search ---
+        function filterEntourage(role) {
+            const cards = document.querySelectorAll('.entourage-card');
+            const tabs = document.querySelectorAll('.entourage-tab');
+
+            tabs.forEach(t => {
+                t.classList.remove('bg-deepNavy', 'text-white');
+                t.classList.add('text-slate-600');
+            });
+            event.target.classList.remove('text-slate-600');
+            event.target.classList.add('bg-deepNavy', 'text-white');
+
+            cards.forEach(card => {
+                if (role === 'all' || card.classList.contains(role)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        function searchEntourage(query) {
+            const cards = document.querySelectorAll('.entourage-card');
+            const q = query.toLowerCase().trim();
+            cards.forEach(card => {
+                const name = card.querySelector('h4').textContent.toLowerCase();
+                if (name.includes(q)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // --- Gallery Filter Logic ---
+        function filterGallery(category) {
+            const items = document.querySelectorAll('.gallery-item');
+            const tabs = document.querySelectorAll('.gallery-tab');
+
+            tabs.forEach(tab => {
+                tab.classList.remove('bg-deepNavy', 'text-white');
+                tab.classList.add('bg-white', 'text-slate-600');
+            });
+
+            event.target.classList.remove('bg-white', 'text-slate-600');
+            event.target.classList.add('bg-deepNavy', 'text-white');
+
+            items.forEach(item => {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // --- Lightbox Functions ---
+        function openLightbox(src, caption) {
+            document.getElementById('lightbox-img').src = src;
+            document.getElementById('lightbox-caption').textContent = caption;
+            document.getElementById('lightbox-modal').classList.remove('hidden');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox-modal').classList.add('hidden');
+        }
+
+        // --- Add Custom Photo (with LocalStorage) ---
+        function togglePhotoModal() {
+            document.getElementById('photo-modal').classList.toggle('hidden');
+        }
+
+        function addCustomPhoto(e) {
+            e.preventDefault();
+            const url = document.getElementById('photo-url').value;
+            const caption = document.getElementById('photo-caption').value;
+            const category = document.getElementById('photo-category').value;
+
+            createGalleryItem(url, caption, category, true);
+
+            // Save to localStorage
+            const savedPhotos = JSON.parse(localStorage.getItem('shaevan_gallery') || '[]');
+            savedPhotos.unshift({ url, caption, category });
+            localStorage.setItem('shaevan_gallery', JSON.stringify(savedPhotos));
+
+            togglePhotoModal();
+            showToast("New memory added to gallery!");
+            e.target.reset();
+        }
+
+        function createGalleryItem(url, caption, category, prepend = false) {
+            const grid = document.getElementById('gallery-grid');
+            const newItem = document.createElement('div');
+            newItem.className = `gallery-item ${category} glass-stationery p-3 rounded-2xl hover:scale-[1.02] transition-transform duration-300 group cursor-pointer`;
+            newItem.onclick = () => openLightbox(url, caption);
+
+            newItem.innerHTML = `
+                <div class="aspect-4/3 rounded-xl overflow-hidden relative bg-slate-100">
+                    <img src="${url}" alt="${caption}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" onerror="this.src='https://placehold.co/600x400/E2EEF8/122646?text=Photo'">
+                    <div class="absolute inset-0 bg-deepNavy/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-2xl">
+                        <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    </div>
+                </div>
+                <p class="text-xs font-cinzel text-deepNavy mt-3 text-center font-semibold">${caption}</p>
+            `;
+
+            if (prepend) {
+                grid.prepend(newItem);
+            } else {
+                grid.appendChild(newItem);
+            }
+        }
+
+        // Load saved photos from localStorage
+        window.addEventListener('DOMContentLoaded', () => {
+            const savedPhotos = JSON.parse(localStorage.getItem('shaevan_gallery') || '[]');
+            savedPhotos.forEach(p => createGalleryItem(p.url, p.caption, p.category, true));
+
+            // Load saved wishes from localStorage
+            const savedWishes = JSON.parse(localStorage.getItem('shaevan_wishes') || '[]');
+            savedWishes.forEach(w => prependWishCard(w.name, w.attendance, w.message, false));
+        });
+
+        // --- Digital Red Envelope Tab Switcher (MariBank & GCash Only) ---
+        const giftAccounts = {
+            mari: { channel: "Digital Banking", name: "MariBank Philippines", number: "0000-1234-5678", raw: "000012345678" },
+            gcash: { channel: "Mobile E-Wallet", name: "GCash", number: "0917-123-4567", raw: "09171234567" }
+        };
+
+        let currentGiftChannel = 'mari';
+
+        function showGiftTab(key) {
+            currentGiftChannel = key;
+            const data = giftAccounts[key];
+            if (!data) return;
+
+            document.querySelectorAll('.gift-tab').forEach(t => {
+                t.classList.remove('bg-white', 'text-deepNavy', 'shadow-sm');
+                t.classList.add('text-slate-600');
+            });
+            const activeTab = document.getElementById(`tab-${key}`);
+            if (activeTab) {
+                activeTab.classList.add('bg-white', 'text-deepNavy', 'shadow-sm');
+                activeTab.classList.remove('text-slate-600');
+            }
+
+            document.getElementById('gift-channel-label').textContent = data.channel;
+            document.getElementById('gift-channel-name').textContent = data.name;
+            document.getElementById('gift-account-number').textContent = data.number;
+        }
+
+        function copyGiftNumber() {
+            const data = giftAccounts[currentGiftChannel];
+            copyToClipboard(data.raw, `Copied ${data.name} Account Number!`);
+        }
+
+        function toggleEnvelopeModal() {
+            document.getElementById('envelope-modal').classList.toggle('hidden');
+        }
+
+        // --- Handle RSVP & Guestbook ---
+        function handleRSVPSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('guest-name').value;
+            const attendance = document.getElementById('guest-attendance').value;
+            const message = document.getElementById('guest-message').value;
+
+            if (message.trim()) {
+                prependWishCard(name, attendance, message, false);
+
+                // Save to localStorage
+                const savedWishes = JSON.parse(localStorage.getItem('shaevan_wishes') || '[]');
+                savedWishes.unshift({ name, attendance, message });
+                localStorage.setItem('shaevan_wishes', JSON.stringify(savedWishes));
+            }
+
+            triggerBlessingConfetti();
+            showToast("Thank you for confirming your presence and love!");
+            e.target.reset();
+        }
+
+        function prependWishCard(name, attendance, message, animate = false) {
+            const wall = document.getElementById('wishes-wall');
+            const card = document.createElement('div');
+            card.className = "glass-stationery p-6 rounded-2xl relative space-y-3 border-l-4 border-l-royalSky transition-all duration-300";
+            card.innerHTML = `
+                <div class="flex justify-between items-start">
+                    <h4 class="font-cinzel font-bold text-deepNavy text-sm">${name}</h4>
+                    <button onclick="likeWish(this)" class="text-xs text-slate-400 hover:text-pink-500 transition flex items-center gap-1">
+                        <i class="fa-regular fa-heart"></i> <span>1</span>
+                    </button>
+                </div>
+                <p class="text-xs text-slate-600 italic font-serif leading-relaxed text-sm">"${message}"</p>
+                <span class="block text-[10px] text-royalSky font-bold uppercase tracking-wider">${attendance === 'Attending' ? 'Attending with Joy' : 'Blessings Sent'}</span>
+            `;
+            wall.prepend(card);
+        }
+
+        // --- Like Wish Function ---
+        function likeWish(btn) {
+            const icon = btn.querySelector('i');
+            const count = btn.querySelector('span');
+            let current = parseInt(count.textContent);
+
+            if (icon.classList.contains('fa-regular')) {
+                icon.className = 'fa-solid fa-heart text-pink-500';
+                count.textContent = current + 1;
+            } else {
+                icon.className = 'fa-regular fa-heart';
+                count.textContent = current - 1;
+            }
+        }
+
+        // --- Copy to Clipboard with Toast ---
+        function copyToClipboard(text, customMsg = "Copied to clipboard!") {
+            if (navigator.clipboard) {
+                navigator.clipboard.writeText(text).then(() => {
+                    showToast(customMsg);
+                });
+            } else {
+                const temp = document.createElement('textarea');
+                temp.value = text;
+                document.body.appendChild(temp);
+                temp.select();
+                document.execCommand('copy');
+                document.body.removeChild(temp);
+                showToast(customMsg);
+            }
+        }
+
+        function copyColor(hex, name) {
+            copyToClipboard(hex, `Copied ${name} color (${hex})`);
+        }
+
+        // --- Toast Notification ---
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-message').textContent = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3200);
+        }
+
+        // --- Add to Google Calendar & Apple/Outlook iCal ---
+        function addToCalendar(type) {
+            const title = encodeURIComponent(`Baby Shaevan Iverson's Holy Baptism - ${type}`);
+            const details = encodeURIComponent("You are cordially invited to celebrate the Holy Baptism & 1st Christening of Baby Shaevan Iverson Manansala!");
+            const location = encodeURIComponent(type === 'Ceremony' 
+                ? "Cathedral of Our Lady of the Immaculate Conception, Aruego Street, Urdaneta City, Pangasinan" 
+                : "Maras (front of Bridge Auxilliary Finance Corp), Maras Perez north, Urdaneta City, Pangasinan");
+            const dates = type === 'Ceremony' 
+                ? "20261214T020000Z/20261214T040000Z" 
+                : "20261214T043000Z/20261214T080000Z";
+            
+            const url = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&details=${details}&location=${location}&dates=${dates}`;
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
